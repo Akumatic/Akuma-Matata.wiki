@@ -1,5 +1,5 @@
 # Extension: fun.py
-This extension gives the fun/game commands.
+This extension gives the bot fun/game commands.
 
 ## Commands
 |Command|Arguments|Required Permission|Description|
